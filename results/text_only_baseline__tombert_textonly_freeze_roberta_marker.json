@@ -1,0 +1,154 @@
+{
+  "run_name": "tombert_textonly_freeze_roberta_marker",
+  "dataset": "tombert_twitter",
+  "manifest_paths": [
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_train.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_dev.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_test.jsonl"
+  ],
+  "text_field": "text_with_marker",
+  "append_emoji": false,
+  "append_emoticon": false,
+  "append_max_items": 0,
+  "emoji_branch": {
+    "source": "none",
+    "fusion": "concat",
+    "emb_dim": 64,
+    "max_len": 8,
+    "min_freq": 1,
+    "vocab_max_size": 0,
+    "vocab_size": 0
+  },
+  "image_branch": {
+    "enabled": false,
+    "clip_model": "",
+    "fusion": "",
+    "mm_hidden": 0,
+    "mm_heads": 0,
+    "mm_dropout": 0.0,
+    "on_bad_image": "",
+    "freeze_image_encoder": false,
+    "freeze_text_encoder": false
+  },
+  "splits": {
+    "train": [
+      "train"
+    ],
+    "dev": [
+      "dev",
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "roberta-base",
+  "max_length": 128,
+  "batch_size": 16,
+  "epochs": 5,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "versions": {
+    "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+    "torch": "2.9.1+cpu",
+    "numpy": "2.3.5",
+    "transformers": "4.57.1"
+  },
+  "tokenizer_info": {
+    "name_or_path": "roberta-base",
+    "vocab_size": 50265,
+    "len": 50265,
+    "is_fast": true
+  },
+  "cache_dir": "C:\\Users\\17622\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": false,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": false,
+    "replace_mention": false,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 3562,
+    "dev": 1176,
+    "test": 1234
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8770863371045066,
+      "dev": {
+        "loss": 0.74560475027239,
+        "acc": 0.6522108843537415,
+        "macro_f1": 0.6274308534356895,
+        "weighted_f1": 0.6524102757717756
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6579438691181987,
+      "dev": {
+        "loss": 0.7311402434432829,
+        "acc": 0.6768707482993197,
+        "macro_f1": 0.6436711255149729,
+        "weighted_f1": 0.6686175969893356
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5003342096246945,
+      "dev": {
+        "loss": 1.0046095650743794,
+        "acc": 0.6139455782312925,
+        "macro_f1": 0.575753631128427,
+        "weighted_f1": 0.5920715768070941
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.378786841816699,
+      "dev": {
+        "loss": 0.7421232423669583,
+        "acc": 0.6870748299319728,
+        "macro_f1": 0.6755599691051528,
+        "weighted_f1": 0.6872337514946395
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.25017986526804653,
+      "dev": {
+        "loss": 0.8981535555543126,
+        "acc": 0.7049319727891157,
+        "macro_f1": 0.672677556105933,
+        "weighted_f1": 0.7022203919010953
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.7331023676655232,
+    "acc": 0.7082658022690438,
+    "macro_f1": 0.6965288173590878,
+    "weighted_f1": 0.7083880089609447,
+    "cm": [
+      [
+        113,
+        44,
+        11
+      ],
+      [
+        45,
+        423,
+        105
+      ],
+      [
+        18,
+        137,
+        338
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.6420    0.6726    0.6570       168\n           1     0.7003    0.7382    0.7188       573\n           2     0.7445    0.6856    0.7138       493\n\n    accuracy                         0.7083      1234\n   macro avg     0.6956    0.6988    0.6965      1234\nweighted avg     0.7100    0.7083    0.7084      1234\n"
+  }
+}

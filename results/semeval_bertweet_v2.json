@@ -1,0 +1,172 @@
+{
+  "run_name": "semeval_bertweet_v2",
+  "dataset": "semeval",
+  "manifest_paths": [
+    "D:\\zyb\\multimodal_hypergraph\\data\\processed\\semeval_subtask_a\\manifest.jsonl"
+  ],
+  "label_semantics": {
+    "positive": 0,
+    "neutral": 1,
+    "negative": 2
+  },
+  "text_field": "text",
+  "append_emoji": true,
+  "append_emoticon": false,
+  "append_max_items": 4,
+  "emoji_branch": {
+    "source": "emoji",
+    "fusion": "gate",
+    "emb_dim": 64,
+    "max_len": 8,
+    "min_freq": 1,
+    "vocab_max_size": 0,
+    "vocab_size": 2
+  },
+  "image_branch": {
+    "enabled": false,
+    "clip_model": "",
+    "fusion": "",
+    "mm_hidden": 0,
+    "mm_heads": 0,
+    "mm_dropout": 0.0,
+    "on_bad_image": "",
+    "freeze_image_encoder": false,
+    "freeze_text_encoder": false
+  },
+  "splits": {
+    "train": [
+      "train"
+    ],
+    "dev": [
+      "dev",
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "vinai/bertweet-base",
+  "max_length": 128,
+  "batch_size": 16,
+  "epochs": 10,
+  "lr": 1e-05,
+  "weight_decay": 0.01,
+  "lr_head": 0.0,
+  "warmup_ratio": 0.06,
+  "lr_scheduler": "cosine",
+  "grad_clip": 1.0,
+  "label_smoothing": 0.1,
+  "seed": 42,
+  "versions": {
+    "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+    "torch": "2.6.0+cu124",
+    "numpy": "2.4.3",
+    "transformers": "5.7.0"
+  },
+  "tokenizer_info": {
+    "name_or_path": "vinai/bertweet-base",
+    "vocab_size": 64000,
+    "len": 64002,
+    "is_fast": false
+  },
+  "cache_dir": "D:\\zyb\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": true,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": false,
+    "replace_mention": false,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 15628,
+    "dev": 5615,
+    "test": 31493
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8955298494414151,
+      "dev": {
+        "loss": 0.7717333418181819,
+        "acc": 0.6388245770258237,
+        "macro_f1": 0.6340023487354123,
+        "weighted_f1": 0.6414056403873335
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7039991808767329,
+      "dev": {
+        "loss": 0.749874005035797,
+        "acc": 0.6568121104185218,
+        "macro_f1": 0.6561002928877984,
+        "weighted_f1": 0.6605442154717792
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6141957425290266,
+      "dev": {
+        "loss": 0.7958529515993221,
+        "acc": 0.6543187889581478,
+        "macro_f1": 0.6531538704944615,
+        "weighted_f1": 0.656760875062705
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5469175473450394,
+      "dev": {
+        "loss": 0.8023850456771687,
+        "acc": 0.6662511130899377,
+        "macro_f1": 0.6632902803925528,
+        "weighted_f1": 0.6701705813851289
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.48918790165087095,
+      "dev": {
+        "loss": 0.8711702725783712,
+        "acc": 0.6641139804096171,
+        "macro_f1": 0.6574245686331653,
+        "weighted_f1": 0.6672615097961281
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4444392198122878,
+      "dev": {
+        "loss": 0.9424256550365704,
+        "acc": 0.6609082813891363,
+        "macro_f1": 0.6570004707866358,
+        "weighted_f1": 0.6617204708125204
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.6577871880778327,
+    "acc": 0.7305750484234592,
+    "macro_f1": 0.717934265945814,
+    "weighted_f1": 0.7308316215672183,
+    "cm": [
+      [
+        8280,
+        2882,
+        251
+      ],
+      [
+        2216,
+        11368,
+        1465
+      ],
+      [
+        101,
+        1570,
+        3360
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.7814    0.7255    0.7524     11413\n           1     0.7186    0.7554    0.7365     15049\n           2     0.6619    0.6679    0.6649      5031\n\n    accuracy                         0.7306     31493\n   macro avg     0.7206    0.7162    0.7179     31493\nweighted avg     0.7323    0.7306    0.7308     31493\n"
+  }
+}

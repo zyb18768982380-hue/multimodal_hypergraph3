@@ -1,0 +1,53 @@
+{
+  "run_name": "semeval_full_text_only_roberta_base_ep1",
+  "dataset": "semeval",
+  "manifest_paths": [
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\semeval_subtask_a\\manifest.jsonl"
+  ],
+  "splits": {
+    "train": [
+      "train"
+    ],
+    "dev": [
+      "dev",
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "roberta-base",
+  "max_length": 96,
+  "batch_size": 16,
+  "epochs": 1,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "cache_dir": "C:\\Users\\17622\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": true,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": true,
+    "replace_mention": true,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 15628,
+    "dev": 5615,
+    "test": 31493
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7099148839590127,
+      "dev": {
+        "loss": 0.7409162436030868,
+        "acc": 0.6466607301869991,
+        "macro_f1": 0.6359967495426925,
+        "weighted_f1": 0.6491545029615716
+      }
+    }
+  ],
+  "test": null
+}

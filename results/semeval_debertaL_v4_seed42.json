@@ -1,0 +1,153 @@
+{
+  "run_name": "semeval_debertaL_v4_seed42",
+  "dataset": "semeval",
+  "manifest_paths": [
+    "..\\data\\processed\\semeval_subtask_a\\manifest_selftrain_v4.jsonl"
+  ],
+  "label_semantics": {
+    "positive": 0,
+    "neutral": 1,
+    "negative": 2
+  },
+  "text_field": "text",
+  "append_emoji": true,
+  "append_emoticon": false,
+  "append_max_items": 4,
+  "emoji_branch": {
+    "source": "emoji",
+    "fusion": "gate",
+    "emb_dim": 64,
+    "max_len": 8,
+    "min_freq": 1,
+    "vocab_max_size": 0,
+    "vocab_size": 2
+  },
+  "image_branch": {
+    "enabled": false,
+    "clip_model": "",
+    "fusion": "",
+    "mm_hidden": 0,
+    "mm_heads": 0,
+    "mm_dropout": 0.0,
+    "on_bad_image": "",
+    "freeze_image_encoder": false,
+    "freeze_text_encoder": false
+  },
+  "splits": {
+    "train": [
+      "train",
+      "dev",
+      "pseudo"
+    ],
+    "dev": [
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "microsoft/deberta-v3-large",
+  "max_length": 128,
+  "batch_size": 8,
+  "epochs": 4,
+  "lr": 7e-06,
+  "weight_decay": 0.01,
+  "lr_head": 0.0,
+  "warmup_ratio": 0.1,
+  "lr_scheduler": "cosine",
+  "grad_clip": 1.0,
+  "label_smoothing": 0.05,
+  "seed": 42,
+  "versions": {
+    "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+    "torch": "2.6.0+cu124",
+    "numpy": "2.4.3",
+    "transformers": "5.7.0"
+  },
+  "tokenizer_info": {
+    "name_or_path": "microsoft/deberta-v3-large",
+    "vocab_size": 128000,
+    "len": 128002,
+    "is_fast": true
+  },
+  "cache_dir": "D:\\zyb\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": true,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": false,
+    "replace_mention": false,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 58254,
+    "dev": 1989,
+    "test": 31493
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4454579676136444,
+      "dev": {
+        "loss": 0.853960242735813,
+        "acc": 0.6390145801910507,
+        "macro_f1": 0.6116831974120663,
+        "weighted_f1": 0.6354098577227836
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.32694078477054006,
+      "dev": {
+        "loss": 1.1746287015547234,
+        "acc": 0.6365007541478129,
+        "macro_f1": 0.6277280914113978,
+        "weighted_f1": 0.6447243068542391
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.268295732075878,
+      "dev": {
+        "loss": 1.1442528143674733,
+        "acc": 0.6546003016591252,
+        "macro_f1": 0.6398896558906713,
+        "weighted_f1": 0.6603995931086641
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.22870166490887325,
+      "dev": {
+        "loss": 1.2656796393863647,
+        "acc": 0.6465560583207642,
+        "macro_f1": 0.6364201768029724,
+        "weighted_f1": 0.6547187533260449
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.9373281128696979,
+    "acc": 0.7213348998190074,
+    "macro_f1": 0.7173253826073746,
+    "weighted_f1": 0.7197285517925709,
+    "cm": [
+      [
+        9295,
+        1893,
+        225
+      ],
+      [
+        3478,
+        9580,
+        1991
+      ],
+      [
+        156,
+        1033,
+        3842
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.7189    0.8144    0.7637     11413\n           1     0.7660    0.6366    0.6953     15049\n           2     0.6342    0.7637    0.6929      5031\n\n    accuracy                         0.7213     31493\n   macro avg     0.7064    0.7382    0.7173     31493\nweighted avg     0.7279    0.7213    0.7197     31493\n"
+  }
+}

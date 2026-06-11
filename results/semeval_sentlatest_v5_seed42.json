@@ -1,0 +1,153 @@
+{
+  "run_name": "semeval_sentlatest_v5_seed42",
+  "dataset": "semeval",
+  "manifest_paths": [
+    "D:\\zyb\\multimodal_hypergraph\\data\\processed\\semeval_subtask_a\\manifest_selftrain_v5.jsonl"
+  ],
+  "label_semantics": {
+    "positive": 0,
+    "neutral": 1,
+    "negative": 2
+  },
+  "text_field": "text",
+  "append_emoji": true,
+  "append_emoticon": false,
+  "append_max_items": 4,
+  "emoji_branch": {
+    "source": "emoji",
+    "fusion": "gate",
+    "emb_dim": 64,
+    "max_len": 8,
+    "min_freq": 1,
+    "vocab_max_size": 0,
+    "vocab_size": 2
+  },
+  "image_branch": {
+    "enabled": false,
+    "clip_model": "",
+    "fusion": "",
+    "mm_hidden": 0,
+    "mm_heads": 0,
+    "mm_dropout": 0.0,
+    "on_bad_image": "",
+    "freeze_image_encoder": false,
+    "freeze_text_encoder": false
+  },
+  "splits": {
+    "train": [
+      "train",
+      "dev",
+      "pseudo"
+    ],
+    "dev": [
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+  "max_length": 128,
+  "batch_size": 32,
+  "epochs": 4,
+  "lr": 1e-05,
+  "weight_decay": 0.01,
+  "lr_head": 0.0,
+  "warmup_ratio": 0.06,
+  "lr_scheduler": "cosine",
+  "grad_clip": 1.0,
+  "label_smoothing": 0.05,
+  "seed": 42,
+  "versions": {
+    "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+    "torch": "2.6.0+cu124",
+    "numpy": "2.4.3",
+    "transformers": "5.7.0"
+  },
+  "tokenizer_info": {
+    "name_or_path": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "vocab_size": 50265,
+    "len": 50266,
+    "is_fast": true
+  },
+  "cache_dir": "D:\\zyb\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": true,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": false,
+    "replace_mention": false,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 58254,
+    "dev": 1989,
+    "test": 31493
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3923112048201349,
+      "dev": {
+        "loss": 0.8421717560480512,
+        "acc": 0.6359979889391654,
+        "macro_f1": 0.6211865002084945,
+        "weighted_f1": 0.6384117566917613
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2985070005738428,
+      "dev": {
+        "loss": 0.8554783704734984,
+        "acc": 0.6395173453996983,
+        "macro_f1": 0.6268578156475523,
+        "weighted_f1": 0.6458406698323811
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.26481613529900283,
+      "dev": {
+        "loss": 0.9912417502630324,
+        "acc": 0.6385118149824032,
+        "macro_f1": 0.6288141341521131,
+        "weighted_f1": 0.6466507232381521
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.24321415161183088,
+      "dev": {
+        "loss": 1.0673964998078724,
+        "acc": 0.6339869281045751,
+        "macro_f1": 0.6262479988136634,
+        "weighted_f1": 0.6413269199147558
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.6503282352601211,
+    "acc": 0.757565173213095,
+    "macro_f1": 0.7504574601483555,
+    "weighted_f1": 0.7577056414644718,
+    "cm": [
+      [
+        8939,
+        2305,
+        169
+      ],
+      [
+        2398,
+        11216,
+        1435
+      ],
+      [
+        125,
+        1203,
+        3703
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.7799    0.7832    0.7816     11413\n           1     0.7617    0.7453    0.7534     15049\n           2     0.6978    0.7360    0.7164      5031\n\n    accuracy                         0.7576     31493\n   macro avg     0.7465    0.7549    0.7505     31493\nweighted avg     0.7581    0.7576    0.7577     31493\n"
+  }
+}

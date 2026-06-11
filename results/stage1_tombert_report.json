@@ -1,0 +1,302 @@
+{
+  "absa_dir": "C:\\Users\\17622\\multimodal_hypergraph\\data\\TomBERT-master\\absa_data",
+  "datasets": [
+    "twitter",
+    "twitter2015"
+  ],
+  "image_root": "data\\tombert_images",
+  "per_dataset": {
+    "twitter": {
+      "train": {
+        "load_stats": {
+          "raw_lines": 3562,
+          "bad_lines": 0,
+          "empty_text": 0
+        },
+        "stats": {
+          "n_samples": 3562,
+          "label_counts": {
+            "2": 1508,
+            "1": 1638,
+            "0": 416
+          },
+          "label_rates": {
+            "2": 0.4233576642335766,
+            "1": 0.45985401459854014,
+            "0": 0.11678832116788321
+          },
+          "avg_token_length": 16.210555867490175,
+          "min_token_length": 5,
+          "max_token_length": 39,
+          "has_url": 0,
+          "has_mention": 0,
+          "has_hashtag": 0,
+          "rate_url": 0.0,
+          "rate_mention": 0.0,
+          "rate_hashtag": 0.0,
+          "has_emoji": 369,
+          "rate_emoji": 0.10359348680516564,
+          "emoji_count_hist": {
+            "0": 3193,
+            "3": 61,
+            "2": 82,
+            "1": 179,
+            "4": 27,
+            "20": 2,
+            "5": 10,
+            "7": 4,
+            "8": 2,
+            "12": 1,
+            "6": 1
+          },
+          "duplicates": {
+            "dup_by_text_norm": 1817
+          },
+          "images": {
+            "image_root": "data\\tombert_images",
+            "total": 3562,
+            "found": 3562,
+            "missing": 0,
+            "found_rate": 1.0
+          }
+        }
+      },
+      "dev": {
+        "load_stats": {
+          "raw_lines": 1176,
+          "bad_lines": 0,
+          "empty_text": 0
+        },
+        "stats": {
+          "n_samples": 1176,
+          "label_counts": {
+            "2": 515,
+            "1": 517,
+            "0": 144
+          },
+          "label_rates": {
+            "2": 0.4379251700680272,
+            "1": 0.43962585034013607,
+            "0": 0.12244897959183673
+          },
+          "avg_token_length": 16.366496598639454,
+          "min_token_length": 6,
+          "max_token_length": 31,
+          "has_url": 0,
+          "has_mention": 0,
+          "has_hashtag": 0,
+          "rate_url": 0.0,
+          "rate_mention": 0.0,
+          "rate_hashtag": 0.0,
+          "has_emoji": 96,
+          "rate_emoji": 0.08163265306122448,
+          "emoji_count_hist": {
+            "0": 1080,
+            "1": 42,
+            "2": 22,
+            "4": 10,
+            "3": 14,
+            "6": 3,
+            "5": 4,
+            "13": 1
+          },
+          "duplicates": {
+            "dup_by_text_norm": 599
+          },
+          "images": {
+            "image_root": "data\\tombert_images",
+            "total": 1176,
+            "found": 1176,
+            "missing": 0,
+            "found_rate": 1.0
+          }
+        }
+      },
+      "test": {
+        "load_stats": {
+          "raw_lines": 1234,
+          "bad_lines": 0,
+          "empty_text": 0
+        },
+        "stats": {
+          "n_samples": 1234,
+          "label_counts": {
+            "2": 493,
+            "1": 573,
+            "0": 168
+          },
+          "label_rates": {
+            "2": 0.39951377633711505,
+            "1": 0.46434359805510533,
+            "0": 0.13614262560777957
+          },
+          "avg_token_length": 16.375202593192867,
+          "min_token_length": 6,
+          "max_token_length": 38,
+          "has_url": 0,
+          "has_mention": 0,
+          "has_hashtag": 0,
+          "rate_url": 0.0,
+          "rate_mention": 0.0,
+          "rate_hashtag": 0.0,
+          "has_emoji": 105,
+          "rate_emoji": 0.08508914100486224,
+          "emoji_count_hist": {
+            "0": 1129,
+            "1": 49,
+            "2": 34,
+            "3": 10,
+            "4": 5,
+            "6": 4,
+            "5": 2,
+            "25": 1
+          },
+          "duplicates": {
+            "dup_by_text_norm": 647
+          },
+          "images": {
+            "image_root": "data\\tombert_images",
+            "total": 1234,
+            "found": 1234,
+            "missing": 0,
+            "found_rate": 1.0
+          }
+        }
+      }
+    },
+    "twitter2015": {
+      "train": {
+        "load_stats": {
+          "raw_lines": 3179,
+          "bad_lines": 0,
+          "empty_text": 0
+        },
+        "stats": {
+          "n_samples": 3179,
+          "label_counts": {
+            "2": 928,
+            "1": 1883,
+            "0": 368
+          },
+          "label_rates": {
+            "2": 0.2919156967599874,
+            "1": 0.5923246303869141,
+            "0": 0.11575967285309846
+          },
+          "avg_token_length": 16.718779490405787,
+          "min_token_length": 2,
+          "max_token_length": 35,
+          "has_url": 0,
+          "has_mention": 0,
+          "has_hashtag": 0,
+          "rate_url": 0.0,
+          "rate_mention": 0.0,
+          "rate_hashtag": 0.0,
+          "has_emoji": 0,
+          "rate_emoji": 0.0,
+          "emoji_count_hist": {
+            "0": 3179
+          },
+          "duplicates": {
+            "dup_by_text_norm": 1079
+          },
+          "images": {
+            "image_root": "data\\tombert_images",
+            "total": 3179,
+            "found": 3179,
+            "missing": 0,
+            "found_rate": 1.0
+          }
+        }
+      },
+      "dev": {
+        "load_stats": {
+          "raw_lines": 1122,
+          "bad_lines": 0,
+          "empty_text": 0
+        },
+        "stats": {
+          "n_samples": 1122,
+          "label_counts": {
+            "1": 670,
+            "2": 303,
+            "0": 149
+          },
+          "label_rates": {
+            "1": 0.5971479500891266,
+            "2": 0.2700534759358289,
+            "0": 0.13279857397504458
+          },
+          "avg_token_length": 16.740641711229948,
+          "min_token_length": 2,
+          "max_token_length": 40,
+          "has_url": 0,
+          "has_mention": 0,
+          "has_hashtag": 0,
+          "rate_url": 0.0,
+          "rate_mention": 0.0,
+          "rate_hashtag": 0.0,
+          "has_emoji": 0,
+          "rate_emoji": 0.0,
+          "emoji_count_hist": {
+            "0": 1122
+          },
+          "duplicates": {
+            "dup_by_text_norm": 395
+          },
+          "images": {
+            "image_root": "data\\tombert_images",
+            "total": 1122,
+            "found": 1122,
+            "missing": 0,
+            "found_rate": 1.0
+          }
+        }
+      },
+      "test": {
+        "load_stats": {
+          "raw_lines": 1037,
+          "bad_lines": 0,
+          "empty_text": 0
+        },
+        "stats": {
+          "n_samples": 1037,
+          "label_counts": {
+            "1": 607,
+            "2": 317,
+            "0": 113
+          },
+          "label_rates": {
+            "1": 0.5853423336547734,
+            "2": 0.3056894889103182,
+            "0": 0.10896817743490839
+          },
+          "avg_token_length": 17.046287367405977,
+          "min_token_length": 2,
+          "max_token_length": 37,
+          "has_url": 0,
+          "has_mention": 0,
+          "has_hashtag": 0,
+          "rate_url": 0.0,
+          "rate_mention": 0.0,
+          "rate_hashtag": 0.0,
+          "has_emoji": 0,
+          "rate_emoji": 0.0,
+          "emoji_count_hist": {
+            "0": 1037
+          },
+          "duplicates": {
+            "dup_by_text_norm": 363
+          },
+          "images": {
+            "image_root": "data\\tombert_images",
+            "total": 1037,
+            "found": 1037,
+            "missing": 0,
+            "found_rate": 1.0
+          }
+        }
+      }
+    }
+  }
+}

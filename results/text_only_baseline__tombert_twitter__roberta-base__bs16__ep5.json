@@ -1,0 +1,159 @@
+{
+  "run_name": "tombert_twitter__roberta-base__bs16__ep5",
+  "dataset": "tombert_twitter",
+  "manifest_paths": [
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_train.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_dev.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_test.jsonl"
+  ],
+  "label_semantics": {
+    "negative": 0,
+    "neutral": 1,
+    "positive": 2
+  },
+  "text_field": "text_with_marker",
+  "append_emoji": false,
+  "append_emoticon": false,
+  "append_max_items": 0,
+  "emoji_branch": {
+    "source": "none",
+    "fusion": "concat",
+    "emb_dim": 64,
+    "max_len": 8,
+    "min_freq": 1,
+    "vocab_max_size": 0,
+    "vocab_size": 0
+  },
+  "image_branch": {
+    "enabled": true,
+    "clip_model": "openai/clip-vit-large-patch14",
+    "fusion": "concat",
+    "mm_hidden": 256,
+    "mm_heads": 4,
+    "mm_dropout": 0.2,
+    "on_bad_image": "blank",
+    "freeze_image_encoder": true,
+    "freeze_text_encoder": false
+  },
+  "splits": {
+    "train": [
+      "train"
+    ],
+    "dev": [
+      "dev",
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "roberta-base",
+  "max_length": 128,
+  "batch_size": 16,
+  "epochs": 5,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "versions": {
+    "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+    "torch": "2.9.1+cpu",
+    "numpy": "2.3.5",
+    "transformers": "4.57.1"
+  },
+  "tokenizer_info": {
+    "name_or_path": "roberta-base",
+    "vocab_size": 50265,
+    "len": 50265,
+    "is_fast": true
+  },
+  "cache_dir": "C:\\Users\\17622\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": false,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": false,
+    "replace_mention": false,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 3562,
+    "dev": 1176,
+    "test": 1234
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9731931852118316,
+      "dev": {
+        "loss": 0.9680392959633389,
+        "acc": 0.4489795918367347,
+        "macro_f1": 0.228743337175782,
+        "weighted_f1": 0.3006404093517894
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.862571659376803,
+      "dev": {
+        "loss": 0.8135448057909269,
+        "acc": 0.6028911564625851,
+        "macro_f1": 0.5806330387622424,
+        "weighted_f1": 0.6014891256993928
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7499211867561255,
+      "dev": {
+        "loss": 0.7657118423565014,
+        "acc": 0.6445578231292517,
+        "macro_f1": 0.6288635264487173,
+        "weighted_f1": 0.6439169567038475
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6402611899536287,
+      "dev": {
+        "loss": 0.7624512111415734,
+        "acc": 0.6828231292517006,
+        "macro_f1": 0.6613420127103967,
+        "weighted_f1": 0.6813511292851683
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5466398656902827,
+      "dev": {
+        "loss": 0.7674914546109535,
+        "acc": 0.6700680272108843,
+        "macro_f1": 0.627711752805764,
+        "weighted_f1": 0.6661481970011105
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.7483809555952365,
+    "acc": 0.7017828200972447,
+    "macro_f1": 0.6793987299898568,
+    "weighted_f1": 0.7003182125004349,
+    "cm": [
+      [
+        99,
+        34,
+        35
+      ],
+      [
+        43,
+        372,
+        158
+      ],
+      [
+        17,
+        81,
+        395
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.6226    0.5893    0.6055       168\n           1     0.7639    0.6492    0.7019       573\n           2     0.6718    0.8012    0.7308       493\n\n    accuracy                         0.7018      1234\n   macro avg     0.6861    0.6799    0.6794      1234\nweighted avg     0.7078    0.7018    0.7003      1234\n"
+  }
+}

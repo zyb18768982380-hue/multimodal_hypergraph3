@@ -1,0 +1,125 @@
+{
+  "dataset": "SemEval Subtask A - Twitter-2015",
+  "paths": {
+    "train_path": "data\\Semeval2017_raw\\DOWNLOAD\\Subtask_A\\twitter-2015train-A.txt",
+    "test_path": "data\\Semeval2017_raw\\DOWNLOAD\\Subtask_A\\twitter-2015test-A.txt"
+  },
+  "split_strategy": {
+    "dev_from_train": true,
+    "dev_ratio": 0.1,
+    "seed": 42,
+    "stratified_by": "label"
+  },
+  "load_stats": {
+    "train_raw": {
+      "raw_lines": 489,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 489
+    },
+    "test_raw": {
+      "raw_lines": 2390,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 2390
+    }
+  },
+  "splits": {
+    "train": {
+      "n_samples": 0,
+      "label_counts": {},
+      "label_rates": {},
+      "empty_text": 0,
+      "avg_token_length": 0.0,
+      "min_token_length": 0,
+      "max_token_length": 0,
+      "has_url": 0,
+      "has_mention": 0,
+      "has_hashtag": 0,
+      "rate_url": 0.0,
+      "rate_mention": 0.0,
+      "rate_hashtag": 0.0,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {},
+      "top_emojis": [],
+      "duplicates": {
+        "dup_by_id": 0,
+        "dup_by_text_exact": 0,
+        "dup_by_text_norm": 0
+      }
+    },
+    "dev": {
+      "n_samples": 0,
+      "label_counts": {},
+      "label_rates": {},
+      "empty_text": 0,
+      "avg_token_length": 0.0,
+      "min_token_length": 0,
+      "max_token_length": 0,
+      "has_url": 0,
+      "has_mention": 0,
+      "has_hashtag": 0,
+      "rate_url": 0.0,
+      "rate_mention": 0.0,
+      "rate_hashtag": 0.0,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {},
+      "top_emojis": [],
+      "duplicates": {
+        "dup_by_id": 0,
+        "dup_by_text_exact": 0,
+        "dup_by_text_norm": 0
+      }
+    },
+    "test": {
+      "n_samples": 0,
+      "label_counts": {},
+      "label_rates": {},
+      "empty_text": 0,
+      "avg_token_length": 0.0,
+      "min_token_length": 0,
+      "max_token_length": 0,
+      "has_url": 0,
+      "has_mention": 0,
+      "has_hashtag": 0,
+      "rate_url": 0.0,
+      "rate_mention": 0.0,
+      "rate_hashtag": 0.0,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {},
+      "top_emojis": [],
+      "duplicates": {
+        "dup_by_id": 0,
+        "dup_by_text_exact": 0,
+        "dup_by_text_norm": 0
+      }
+    }
+  },
+  "overall": {
+    "n_samples": 0,
+    "label_counts": {},
+    "label_rates": {},
+    "empty_text": 0,
+    "avg_token_length": 0.0,
+    "min_token_length": 0,
+    "max_token_length": 0,
+    "has_url": 0,
+    "has_mention": 0,
+    "has_hashtag": 0,
+    "rate_url": 0.0,
+    "rate_mention": 0.0,
+    "rate_hashtag": 0.0,
+    "has_emoji": 0,
+    "rate_emoji": 0.0,
+    "emoji_count_hist": {},
+    "top_emojis": [],
+    "duplicates": {
+      "dup_by_id": 0,
+      "dup_by_text_exact": 0,
+      "dup_by_text_norm": 0
+    }
+  }
+}

@@ -1,0 +1,6 @@
+Model,Test Acc,Test F1,Val F1,Pos F1,Neu F1,Neg F1,Precision,Recall
+Baseline (MLP Concat),0.7551,0.5982,0.6175,0.8415,0.2772,0.6757,0.6861,0.5791
+Hypergraph (原版 Full-batch),0.6935,0.6008,0.5600,0.7883,0.4106,0.6036,0.6012,0.6004
+Hypergraph (Mini-batch),0.6965,0.5565,0.5635,0.7937,0.3019,0.5738,0.6278,0.5368
+Hypergraph (Best: Mini-batch + Focal),0.6935,0.6008,0.5600,0.7883,0.4106,0.6036,0.6012,0.6004
+Hypergraph (Distillation),0.6760,0.5785,0.5490,0.7780,0.3727,0.5849,0.5762,0.5818

@@ -1,0 +1,99 @@
+{
+  "run_name": "tombert_twitter_text_with_marker_bertweet_base_ep3",
+  "dataset": "tombert_twitter",
+  "manifest_paths": [
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_train.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_dev.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_test.jsonl"
+  ],
+  "text_field": "text_with_marker",
+  "splits": {
+    "train": [
+      "train"
+    ],
+    "dev": [
+      "dev",
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "vinai/bertweet-base",
+  "max_length": 96,
+  "batch_size": 16,
+  "epochs": 3,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "cache_dir": "C:\\Users\\17622\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": false,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": true,
+    "replace_mention": true,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 3562,
+    "dev": 1176,
+    "test": 1234
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8451907126892843,
+      "dev": {
+        "loss": 0.7165194169895069,
+        "acc": 0.6547619047619048,
+        "macro_f1": 0.6424802529319816,
+        "weighted_f1": 0.6569856424890388
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5990635366450511,
+      "dev": {
+        "loss": 0.7263296617043985,
+        "acc": 0.6870748299319728,
+        "macro_f1": 0.6657470568254827,
+        "weighted_f1": 0.6830221579316943
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.45503978484681906,
+      "dev": {
+        "loss": 0.7709507764996709,
+        "acc": 0.6828231292517006,
+        "macro_f1": 0.664387454700194,
+        "weighted_f1": 0.6843663847491949
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.6893932677996464,
+    "acc": 0.7179902755267423,
+    "macro_f1": 0.7100030174987709,
+    "weighted_f1": 0.7176583245536517,
+    "cm": [
+      [
+        124,
+        31,
+        13
+      ],
+      [
+        52,
+        440,
+        81
+      ],
+      [
+        17,
+        154,
+        322
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.6425    0.7381    0.6870       168\n           1     0.7040    0.7679    0.7346       573\n           2     0.7740    0.6531    0.7085       493\n\n    accuracy                         0.7180      1234\n   macro avg     0.7068    0.7197    0.7100      1234\nweighted avg     0.7236    0.7180    0.7177      1234\n"
+  }
+}

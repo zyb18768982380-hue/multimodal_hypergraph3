@@ -1,0 +1,165 @@
+{
+  "dataset": "SemEval Subtask A - Twitter-2015",
+  "paths": {
+    "train_path": "C:\\Users\\17622\\multimodal_hypergraph\\data\\Semeval2017_raw\\GOLD\\Subtask_A\\twitter-2015train-A.txt",
+    "test_path": "C:\\Users\\17622\\multimodal_hypergraph\\data\\Semeval2017_raw\\GOLD\\Subtask_A\\twitter-2015test-A.txt"
+  },
+  "split_strategy": {
+    "dev_from_train": true,
+    "dev_ratio": 0.1,
+    "seed": 42,
+    "stratified_by": "label"
+  },
+  "load_stats": {
+    "train_raw": {
+      "raw_lines": 489,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0
+    },
+    "test_raw": {
+      "raw_lines": 2390,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0
+    }
+  },
+  "splits": {
+    "train": {
+      "n_samples": 440,
+      "label_counts": {
+        "neutral": 228,
+        "negative": 59,
+        "positive": 153
+      },
+      "label_rates": {
+        "neutral": 0.5181818181818182,
+        "negative": 0.1340909090909091,
+        "positive": 0.3477272727272727
+      },
+      "empty_text": 0,
+      "avg_token_length": 19.754545454545454,
+      "min_token_length": 6,
+      "max_token_length": 31,
+      "has_url": 80,
+      "has_mention": 168,
+      "has_hashtag": 104,
+      "rate_url": 0.18181818181818182,
+      "rate_mention": 0.38181818181818183,
+      "rate_hashtag": 0.23636363636363636,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {
+        "0": 440
+      },
+      "top_emojis": [],
+      "duplicates": {
+        "dup_by_id": 1,
+        "dup_by_text_exact": 0,
+        "dup_by_text_norm": 0
+      }
+    },
+    "dev": {
+      "n_samples": 49,
+      "label_counts": {
+        "neutral": 25,
+        "positive": 17,
+        "negative": 7
+      },
+      "label_rates": {
+        "neutral": 0.5102040816326531,
+        "positive": 0.3469387755102041,
+        "negative": 0.14285714285714285
+      },
+      "empty_text": 0,
+      "avg_token_length": 18.73469387755102,
+      "min_token_length": 10,
+      "max_token_length": 27,
+      "has_url": 10,
+      "has_mention": 21,
+      "has_hashtag": 14,
+      "rate_url": 0.20408163265306123,
+      "rate_mention": 0.42857142857142855,
+      "rate_hashtag": 0.2857142857142857,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {
+        "0": 49
+      },
+      "top_emojis": [],
+      "duplicates": {
+        "dup_by_id": 0,
+        "dup_by_text_exact": 0,
+        "dup_by_text_norm": 0
+      }
+    },
+    "test": {
+      "n_samples": 2390,
+      "label_counts": {
+        "negative": 365,
+        "positive": 1038,
+        "neutral": 987
+      },
+      "label_rates": {
+        "negative": 0.15271966527196654,
+        "positive": 0.43430962343096235,
+        "neutral": 0.41297071129707114
+      },
+      "empty_text": 0,
+      "avg_token_length": 19.359832635983263,
+      "min_token_length": 4,
+      "max_token_length": 33,
+      "has_url": 670,
+      "has_mention": 694,
+      "has_hashtag": 471,
+      "rate_url": 0.2803347280334728,
+      "rate_mention": 0.2903765690376569,
+      "rate_hashtag": 0.19707112970711296,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {
+        "0": 2390
+      },
+      "top_emojis": [],
+      "duplicates": {
+        "dup_by_id": 11,
+        "dup_by_text_exact": 21,
+        "dup_by_text_norm": 22
+      }
+    }
+  },
+  "overall": {
+    "n_samples": 2879,
+    "label_counts": {
+      "neutral": 1240,
+      "negative": 431,
+      "positive": 1208
+    },
+    "label_rates": {
+      "neutral": 0.43070510593956235,
+      "negative": 0.149704758596735,
+      "positive": 0.41959013546370266
+    },
+    "empty_text": 0,
+    "avg_token_length": 19.409517193469956,
+    "min_token_length": 4,
+    "max_token_length": 33,
+    "has_url": 760,
+    "has_mention": 883,
+    "has_hashtag": 589,
+    "rate_url": 0.26398054880166727,
+    "rate_mention": 0.30670371656825285,
+    "rate_hashtag": 0.2045849253212921,
+    "has_emoji": 0,
+    "rate_emoji": 0.0,
+    "emoji_count_hist": {
+      "0": 2879
+    },
+    "top_emojis": [],
+    "duplicates": {
+      "dup_by_id": 12,
+      "dup_by_text_exact": 21,
+      "dup_by_text_norm": 22
+    }
+  }
+}

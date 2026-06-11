@@ -1,0 +1,102 @@
+{
+  "run_name": "tombert_mm_smoke_crossattn",
+  "dataset": "tombert_twitter",
+  "manifest_paths": [
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_train.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_dev.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_test.jsonl"
+  ],
+  "text_field": "text",
+  "append_emoji": false,
+  "append_emoticon": false,
+  "append_max_items": 0,
+  "emoji_branch": {
+    "source": "none",
+    "fusion": "concat",
+    "emb_dim": 64,
+    "max_len": 8,
+    "min_freq": 1,
+    "vocab_max_size": 0,
+    "vocab_size": 0
+  },
+  "image_branch": {
+    "enabled": true,
+    "clip_model": "openai/clip-vit-base-patch32",
+    "fusion": "cross_attn",
+    "mm_hidden": 256,
+    "mm_heads": 4,
+    "mm_dropout": 0.2,
+    "on_bad_image": "blank",
+    "freeze_image_encoder": true,
+    "freeze_text_encoder": false
+  },
+  "splits": {
+    "train": [
+      "train"
+    ],
+    "dev": [
+      "dev",
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "roberta-base",
+  "max_length": 128,
+  "batch_size": 8,
+  "epochs": 1,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "cache_dir": "C:\\Users\\17622\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": false,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": false,
+    "replace_mention": false,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 64,
+    "dev": 64,
+    "test": 64
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0942187309265137,
+      "dev": {
+        "loss": 0.9820290729403496,
+        "acc": 0.375,
+        "macro_f1": 0.24379481522338664,
+        "weighted_f1": 0.350334390512962
+      }
+    }
+  ],
+  "test": {
+    "loss": 1.0330171436071396,
+    "acc": 0.390625,
+    "macro_f1": 0.26419442698512463,
+    "weighted_f1": 0.3446633406662476,
+    "cm": [
+      [
+        0,
+        8,
+        3
+      ],
+      [
+        0,
+        19,
+        12
+      ],
+      [
+        0,
+        16,
+        6
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.0000    0.0000    0.0000        11\n           1     0.4419    0.6129    0.5135        31\n           2     0.2857    0.2727    0.2791        22\n\n    accuracy                         0.3906        64\n   macro avg     0.2425    0.2952    0.2642        64\nweighted avg     0.3122    0.3906    0.3447        64\n"
+  }
+}

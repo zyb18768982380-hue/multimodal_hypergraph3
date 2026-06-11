@@ -1,0 +1,979 @@
+{
+  "input_dir": "C:\\Users\\17622\\multimodal_hypergraph\\data\\Semeval2017_raw\\GOLD\\Subtask_A",
+  "n_files": 14,
+  "files": [
+    "README.txt",
+    "twitter-2013dev-A.txt",
+    "twitter-2013test-A.txt",
+    "twitter-2013train-A.txt",
+    "twitter-2014sarcasm-A.txt",
+    "twitter-2014test-A.txt",
+    "twitter-2015test-A.txt",
+    "twitter-2015train-A.txt",
+    "twitter-2016dev-A.txt",
+    "twitter-2016devtest-A.txt",
+    "twitter-2016test-A.txt",
+    "twitter-2016train-A.txt",
+    "livejournal-2014test-A.tsv",
+    "sms-2013test-A.tsv"
+  ],
+  "dedup": {
+    "mode": "text_norm",
+    "removed": 748
+  },
+  "per_file": {
+    "README.txt": {
+      "load_stats": {
+        "raw_lines": 61,
+        "empty_lines": 24,
+        "bad_lines": 37,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 0,
+        "label_counts": {},
+        "label_rates": {},
+        "avg_token_length": 0.0,
+        "min_token_length": 0,
+        "max_token_length": 0,
+        "has_url": 0,
+        "has_mention": 0,
+        "has_hashtag": 0,
+        "rate_url": 0.0,
+        "rate_mention": 0.0,
+        "rate_hashtag": 0.0,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {},
+        "top_emojis": [],
+        "has_emoticon": 0,
+        "rate_emoticon": 0.0,
+        "duplicates": {
+          "dup_by_id": 0,
+          "dup_by_text_exact": 0,
+          "dup_by_text_norm": 0
+        }
+      }
+    },
+    "twitter-2013dev-A.txt": {
+      "load_stats": {
+        "raw_lines": 1654,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 1654,
+        "label_counts": {
+          "neutral": 739,
+          "negative": 340,
+          "positive": 575
+        },
+        "label_rates": {
+          "neutral": 0.4467956469165659,
+          "negative": 0.20556227327690446,
+          "positive": 0.3476420798065296
+        },
+        "avg_token_length": 19.505441354292625,
+        "min_token_length": 6,
+        "max_token_length": 32,
+        "has_url": 293,
+        "has_mention": 620,
+        "has_hashtag": 342,
+        "rate_url": 0.17714631197097944,
+        "rate_mention": 0.37484885126964934,
+        "rate_hashtag": 0.2067714631197098,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 1654
+        },
+        "top_emojis": [],
+        "has_emoticon": 442,
+        "rate_emoticon": 0.2672309552599758,
+        "duplicates": {
+          "dup_by_id": 5,
+          "dup_by_text_exact": 5,
+          "dup_by_text_norm": 5
+        }
+      }
+    },
+    "twitter-2013test-A.txt": {
+      "load_stats": {
+        "raw_lines": 3547,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 3547,
+        "label_counts": {
+          "positive": 1475,
+          "neutral": 1513,
+          "negative": 559
+        },
+        "label_rates": {
+          "positive": 0.41584437552861575,
+          "neutral": 0.4265576543557936,
+          "negative": 0.15759797011559065
+        },
+        "avg_token_length": 19.518466309557372,
+        "min_token_length": 5,
+        "max_token_length": 32,
+        "has_url": 994,
+        "has_mention": 1077,
+        "has_hashtag": 718,
+        "rate_url": 0.28023681984775867,
+        "rate_mention": 0.3036368762334367,
+        "rate_hashtag": 0.20242458415562448,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 3547
+        },
+        "top_emojis": [],
+        "has_emoticon": 1243,
+        "rate_emoticon": 0.3504369890047928,
+        "duplicates": {
+          "dup_by_id": 2,
+          "dup_by_text_exact": 2,
+          "dup_by_text_norm": 2
+        }
+      }
+    },
+    "twitter-2013train-A.txt": {
+      "load_stats": {
+        "raw_lines": 9684,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 9684,
+        "label_counts": {
+          "positive": 3640,
+          "negative": 1458,
+          "neutral": 4586
+        },
+        "label_rates": {
+          "positive": 0.37587773647253203,
+          "negative": 0.15055762081784388,
+          "neutral": 0.4735646427096241
+        },
+        "avg_token_length": 19.535212722015697,
+        "min_token_length": 4,
+        "max_token_length": 35,
+        "has_url": 2112,
+        "has_mention": 3298,
+        "has_hashtag": 1911,
+        "rate_url": 0.218091697645601,
+        "rate_mention": 0.3405617513424205,
+        "rate_hashtag": 0.1973358116480793,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 9684
+        },
+        "top_emojis": [],
+        "has_emoticon": 2861,
+        "rate_emoticon": 0.2954357703428335,
+        "duplicates": {
+          "dup_by_id": 35,
+          "dup_by_text_exact": 35,
+          "dup_by_text_norm": 35
+        }
+      }
+    },
+    "twitter-2014sarcasm-A.txt": {
+      "load_stats": {
+        "raw_lines": 86,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 86,
+        "label_counts": {
+          "negative": 40,
+          "neutral": 13,
+          "positive": 33
+        },
+        "label_rates": {
+          "negative": 0.46511627906976744,
+          "neutral": 0.1511627906976744,
+          "positive": 0.38372093023255816
+        },
+        "avg_token_length": 14.220930232558139,
+        "min_token_length": 4,
+        "max_token_length": 28,
+        "has_url": 8,
+        "has_mention": 21,
+        "has_hashtag": 35,
+        "rate_url": 0.09302325581395349,
+        "rate_mention": 0.2441860465116279,
+        "rate_hashtag": 0.4069767441860465,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 86
+        },
+        "top_emojis": [],
+        "has_emoticon": 12,
+        "rate_emoticon": 0.13953488372093023,
+        "duplicates": {
+          "dup_by_id": 0,
+          "dup_by_text_exact": 0,
+          "dup_by_text_norm": 0
+        }
+      }
+    },
+    "twitter-2014test-A.txt": {
+      "load_stats": {
+        "raw_lines": 1853,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 1853,
+        "label_counts": {
+          "positive": 982,
+          "neutral": 669,
+          "negative": 202
+        },
+        "label_rates": {
+          "positive": 0.5299514301133297,
+          "neutral": 0.36103615758229896,
+          "negative": 0.1090124123043713
+        },
+        "avg_token_length": 19.592552617377226,
+        "min_token_length": 6,
+        "max_token_length": 33,
+        "has_url": 536,
+        "has_mention": 595,
+        "has_hashtag": 315,
+        "rate_url": 0.2892606583917971,
+        "rate_mention": 0.3211009174311927,
+        "rate_hashtag": 0.16999460334592553,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 1853
+        },
+        "top_emojis": [],
+        "has_emoticon": 668,
+        "rate_emoticon": 0.3604964921748516,
+        "duplicates": {
+          "dup_by_id": 0,
+          "dup_by_text_exact": 0,
+          "dup_by_text_norm": 0
+        }
+      }
+    },
+    "twitter-2015test-A.txt": {
+      "load_stats": {
+        "raw_lines": 2390,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 2390,
+        "label_counts": {
+          "negative": 365,
+          "positive": 1038,
+          "neutral": 987
+        },
+        "label_rates": {
+          "negative": 0.15271966527196654,
+          "positive": 0.43430962343096235,
+          "neutral": 0.41297071129707114
+        },
+        "avg_token_length": 19.359832635983263,
+        "min_token_length": 4,
+        "max_token_length": 33,
+        "has_url": 670,
+        "has_mention": 694,
+        "has_hashtag": 471,
+        "rate_url": 0.2803347280334728,
+        "rate_mention": 0.2903765690376569,
+        "rate_hashtag": 0.19707112970711296,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 2390
+        },
+        "top_emojis": [],
+        "has_emoticon": 741,
+        "rate_emoticon": 0.3100418410041841,
+        "duplicates": {
+          "dup_by_id": 11,
+          "dup_by_text_exact": 21,
+          "dup_by_text_norm": 22
+        }
+      }
+    },
+    "twitter-2015train-A.txt": {
+      "load_stats": {
+        "raw_lines": 489,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 489,
+        "label_counts": {
+          "negative": 66,
+          "neutral": 253,
+          "positive": 170
+        },
+        "label_rates": {
+          "negative": 0.13496932515337423,
+          "neutral": 0.5173824130879345,
+          "positive": 0.3476482617586912
+        },
+        "avg_token_length": 19.652351738241308,
+        "min_token_length": 6,
+        "max_token_length": 31,
+        "has_url": 90,
+        "has_mention": 189,
+        "has_hashtag": 118,
+        "rate_url": 0.18404907975460122,
+        "rate_mention": 0.38650306748466257,
+        "rate_hashtag": 0.24130879345603273,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 489
+        },
+        "top_emojis": [],
+        "has_emoticon": 125,
+        "rate_emoticon": 0.2556237218813906,
+        "duplicates": {
+          "dup_by_id": 1,
+          "dup_by_text_exact": 0,
+          "dup_by_text_norm": 0
+        }
+      }
+    },
+    "twitter-2016dev-A.txt": {
+      "load_stats": {
+        "raw_lines": 1999,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 1999,
+        "label_counts": {
+          "neutral": 765,
+          "positive": 843,
+          "negative": 391
+        },
+        "label_rates": {
+          "neutral": 0.3826913456728364,
+          "positive": 0.42171085542771386,
+          "negative": 0.19559779889944973
+        },
+        "avg_token_length": 19.50625312656328,
+        "min_token_length": 6,
+        "max_token_length": 31,
+        "has_url": 731,
+        "has_mention": 660,
+        "has_hashtag": 319,
+        "rate_url": 0.36568284142071034,
+        "rate_mention": 0.33016508254127064,
+        "rate_hashtag": 0.15957978989494748,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 1999
+        },
+        "top_emojis": [],
+        "has_emoticon": 773,
+        "rate_emoticon": 0.38669334667333666,
+        "duplicates": {
+          "dup_by_id": 2,
+          "dup_by_text_exact": 2,
+          "dup_by_text_norm": 2
+        }
+      }
+    },
+    "twitter-2016devtest-A.txt": {
+      "load_stats": {
+        "raw_lines": 2000,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 2000,
+        "label_counts": {
+          "neutral": 681,
+          "negative": 325,
+          "positive": 994
+        },
+        "label_rates": {
+          "neutral": 0.3405,
+          "negative": 0.1625,
+          "positive": 0.497
+        },
+        "avg_token_length": 19.6515,
+        "min_token_length": 5,
+        "max_token_length": 33,
+        "has_url": 572,
+        "has_mention": 624,
+        "has_hashtag": 332,
+        "rate_url": 0.286,
+        "rate_mention": 0.312,
+        "rate_hashtag": 0.166,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 2000
+        },
+        "top_emojis": [],
+        "has_emoticon": 631,
+        "rate_emoticon": 0.3155,
+        "duplicates": {
+          "dup_by_id": 2,
+          "dup_by_text_exact": 2,
+          "dup_by_text_norm": 2
+        }
+      }
+    },
+    "twitter-2016test-A.txt": {
+      "load_stats": {
+        "raw_lines": 20633,
+        "empty_lines": 0,
+        "bad_lines": 1,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 20632,
+        "label_counts": {
+          "neutral": 10342,
+          "negative": 3231,
+          "positive": 7059
+        },
+        "label_rates": {
+          "neutral": 0.5012601783637068,
+          "negative": 0.15660139588987979,
+          "positive": 0.34213842574641334
+        },
+        "avg_token_length": 19.624321442419543,
+        "min_token_length": 1,
+        "max_token_length": 33,
+        "has_url": 5981,
+        "has_mention": 5395,
+        "has_hashtag": 3784,
+        "rate_url": 0.28988949205118264,
+        "rate_mention": 0.2614870104691741,
+        "rate_hashtag": 0.1834044203179527,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 20632
+        },
+        "top_emojis": [],
+        "has_emoticon": 6437,
+        "rate_emoticon": 0.31199108181465685,
+        "duplicates": {
+          "dup_by_id": 76,
+          "dup_by_text_exact": 80,
+          "dup_by_text_norm": 80
+        }
+      }
+    },
+    "twitter-2016train-A.txt": {
+      "load_stats": {
+        "raw_lines": 6000,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 6000,
+        "label_counts": {
+          "negative": 863,
+          "neutral": 2043,
+          "positive": 3094
+        },
+        "label_rates": {
+          "negative": 0.14383333333333334,
+          "neutral": 0.3405,
+          "positive": 0.5156666666666667
+        },
+        "avg_token_length": 19.439833333333333,
+        "min_token_length": 5,
+        "max_token_length": 34,
+        "has_url": 2031,
+        "has_mention": 1689,
+        "has_hashtag": 1015,
+        "rate_url": 0.3385,
+        "rate_mention": 0.2815,
+        "rate_hashtag": 0.16916666666666666,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 6000
+        },
+        "top_emojis": [],
+        "has_emoticon": 2171,
+        "rate_emoticon": 0.36183333333333334,
+        "duplicates": {
+          "dup_by_id": 25,
+          "dup_by_text_exact": 25,
+          "dup_by_text_norm": 25
+        }
+      }
+    },
+    "livejournal-2014test-A.tsv": {
+      "load_stats": {
+        "raw_lines": 1142,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 1142,
+        "label_counts": {
+          "negative": 304,
+          "neutral": 411,
+          "positive": 427
+        },
+        "label_rates": {
+          "negative": 0.266199649737303,
+          "neutral": 0.35989492119089317,
+          "positive": 0.37390542907180385
+        },
+        "avg_token_length": 13.32399299474606,
+        "min_token_length": 2,
+        "max_token_length": 28,
+        "has_url": 1,
+        "has_mention": 0,
+        "has_hashtag": 0,
+        "rate_url": 0.0008756567425569177,
+        "rate_mention": 0.0,
+        "rate_hashtag": 0.0,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 1142
+        },
+        "top_emojis": [],
+        "has_emoticon": 51,
+        "rate_emoticon": 0.0446584938704028,
+        "duplicates": {
+          "dup_by_id": 0,
+          "dup_by_text_exact": 1,
+          "dup_by_text_norm": 1
+        }
+      }
+    },
+    "sms-2013test-A.tsv": {
+      "load_stats": {
+        "raw_lines": 2094,
+        "empty_lines": 0,
+        "bad_lines": 0,
+        "invalid_label_lines": 0,
+        "empty_text": 0
+      },
+      "stats": {
+        "n_samples": 2094,
+        "label_counts": {
+          "neutral": 1208,
+          "negative": 394,
+          "positive": 492
+        },
+        "label_rates": {
+          "neutral": 0.5768863419293219,
+          "negative": 0.18815663801337154,
+          "positive": 0.2349570200573066
+        },
+        "avg_token_length": 15.183381088825215,
+        "min_token_length": 2,
+        "max_token_length": 65,
+        "has_url": 4,
+        "has_mention": 0,
+        "has_hashtag": 0,
+        "rate_url": 0.0019102196752626551,
+        "rate_mention": 0.0,
+        "rate_hashtag": 0.0,
+        "has_emoji": 0,
+        "rate_emoji": 0.0,
+        "emoji_count_hist": {
+          "0": 2094
+        },
+        "top_emojis": [],
+        "has_emoticon": 62,
+        "rate_emoticon": 0.029608404966571154,
+        "duplicates": {
+          "dup_by_id": 0,
+          "dup_by_text_exact": 11,
+          "dup_by_text_norm": 13
+        }
+      }
+    }
+  },
+  "by_split": {
+    "dev": {
+      "n_samples": 3653,
+      "label_counts": {
+        "neutral": 1504,
+        "negative": 731,
+        "positive": 1418
+      },
+      "label_rates": {
+        "neutral": 0.41171639748152206,
+        "negative": 0.20010949904188338,
+        "positive": 0.3881741034765946
+      },
+      "avg_token_length": 19.50588557350123,
+      "min_token_length": 6,
+      "max_token_length": 32,
+      "has_url": 1024,
+      "has_mention": 1280,
+      "has_hashtag": 661,
+      "rate_url": 0.2803175472214618,
+      "rate_mention": 0.35039693402682726,
+      "rate_hashtag": 0.18094716671229127,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {
+        "0": 3653
+      },
+      "top_emojis": [],
+      "has_emoticon": 1215,
+      "rate_emoticon": 0.33260333972077744,
+      "duplicates": {
+        "dup_by_id": 7,
+        "dup_by_text_exact": 7,
+        "dup_by_text_norm": 7
+      }
+    },
+    "devtest": {
+      "n_samples": 2000,
+      "label_counts": {
+        "neutral": 681,
+        "negative": 325,
+        "positive": 994
+      },
+      "label_rates": {
+        "neutral": 0.3405,
+        "negative": 0.1625,
+        "positive": 0.497
+      },
+      "avg_token_length": 19.6515,
+      "min_token_length": 5,
+      "max_token_length": 33,
+      "has_url": 572,
+      "has_mention": 624,
+      "has_hashtag": 332,
+      "rate_url": 0.286,
+      "rate_mention": 0.312,
+      "rate_hashtag": 0.166,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {
+        "0": 2000
+      },
+      "top_emojis": [],
+      "has_emoticon": 631,
+      "rate_emoticon": 0.3155,
+      "duplicates": {
+        "dup_by_id": 2,
+        "dup_by_text_exact": 2,
+        "dup_by_text_norm": 2
+      }
+    },
+    "test": {
+      "n_samples": 31658,
+      "label_counts": {
+        "positive": 11473,
+        "neutral": 15130,
+        "negative": 5055
+      },
+      "label_rates": {
+        "positive": 0.36240444753300904,
+        "neutral": 0.4779202729167983,
+        "negative": 0.15967527955019267
+      },
+      "avg_token_length": 19.069619053635734,
+      "min_token_length": 1,
+      "max_token_length": 65,
+      "has_url": 8186,
+      "has_mention": 7761,
+      "has_hashtag": 5288,
+      "rate_url": 0.25857603133489165,
+      "rate_mention": 0.24515130456756587,
+      "rate_hashtag": 0.1670351885779266,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {
+        "0": 31658
+      },
+      "top_emojis": [],
+      "has_emoticon": 9202,
+      "rate_emoticon": 0.29066902520689875,
+      "duplicates": {
+        "dup_by_id": 89,
+        "dup_by_text_exact": 115,
+        "dup_by_text_norm": 118
+      }
+    },
+    "train": {
+      "n_samples": 16173,
+      "label_counts": {
+        "positive": 6904,
+        "negative": 2387,
+        "neutral": 6882
+      },
+      "label_rates": {
+        "positive": 0.4268843133617758,
+        "negative": 0.14759166512088048,
+        "neutral": 0.4255240215173437
+      },
+      "avg_token_length": 19.503369813887343,
+      "min_token_length": 4,
+      "max_token_length": 35,
+      "has_url": 4233,
+      "has_mention": 5176,
+      "has_hashtag": 3044,
+      "rate_url": 0.26173251715822665,
+      "rate_mention": 0.32003957212638345,
+      "rate_hashtag": 0.18821492611142027,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {
+        "0": 16173
+      },
+      "top_emojis": [],
+      "has_emoticon": 5157,
+      "rate_emoticon": 0.31886477462437396,
+      "duplicates": {
+        "dup_by_id": 548,
+        "dup_by_text_exact": 545,
+        "dup_by_text_norm": 545
+      }
+    },
+    "unknown": {
+      "n_samples": 86,
+      "label_counts": {
+        "negative": 40,
+        "neutral": 13,
+        "positive": 33
+      },
+      "label_rates": {
+        "negative": 0.46511627906976744,
+        "neutral": 0.1511627906976744,
+        "positive": 0.38372093023255816
+      },
+      "avg_token_length": 14.220930232558139,
+      "min_token_length": 4,
+      "max_token_length": 28,
+      "has_url": 8,
+      "has_mention": 21,
+      "has_hashtag": 35,
+      "rate_url": 0.09302325581395349,
+      "rate_mention": 0.2441860465116279,
+      "rate_hashtag": 0.4069767441860465,
+      "has_emoji": 0,
+      "rate_emoji": 0.0,
+      "emoji_count_hist": {
+        "0": 86
+      },
+      "top_emojis": [],
+      "has_emoticon": 12,
+      "rate_emoticon": 0.13953488372093023,
+      "duplicates": {
+        "dup_by_id": 0,
+        "dup_by_text_exact": 0,
+        "dup_by_text_norm": 0
+      }
+    }
+  },
+  "overall": {
+    "n_samples": 53570,
+    "label_counts": {
+      "neutral": 24210,
+      "negative": 8538,
+      "positive": 20822
+    },
+    "label_rates": {
+      "neutral": 0.4519320515213739,
+      "negative": 0.15938025014000373,
+      "positive": 0.3886876983386224
+    },
+    "avg_token_length": 19.24425984692925,
+    "min_token_length": 1,
+    "max_token_length": 65,
+    "has_url": 14023,
+    "has_mention": 14862,
+    "has_hashtag": 9360,
+    "rate_url": 0.26176964719059176,
+    "rate_mention": 0.2774313981706179,
+    "rate_hashtag": 0.17472465932424866,
+    "has_emoji": 0,
+    "rate_emoji": 0.0,
+    "emoji_count_hist": {
+      "0": 53570
+    },
+    "top_emojis": [],
+    "has_emoticon": 16217,
+    "rate_emoticon": 0.302725406010827,
+    "duplicates": {
+      "dup_by_id": 764,
+      "dup_by_text_exact": 745,
+      "dup_by_text_norm": 748
+    }
+  },
+  "overall_deduped": {
+    "n_samples": 52822,
+    "label_counts": {
+      "positive": 20558,
+      "neutral": 23833,
+      "negative": 8431
+    },
+    "label_rates": {
+      "positive": 0.3891938964825262,
+      "neutral": 0.45119457801673546,
+      "negative": 0.15961152550073832
+    },
+    "avg_token_length": 19.237874370527432,
+    "min_token_length": 1,
+    "max_token_length": 65,
+    "has_url": 13856,
+    "has_mention": 14621,
+    "has_hashtag": 9185,
+    "rate_url": 0.262314944530688,
+    "rate_mention": 0.2767975464768468,
+    "rate_hashtag": 0.17388588088296544,
+    "has_emoji": 0,
+    "rate_emoji": 0.0,
+    "emoji_count_hist": {
+      "0": 52822
+    },
+    "top_emojis": [],
+    "has_emoticon": 16008,
+    "rate_emoticon": 0.3030555450380523,
+    "duplicates": {
+      "dup_by_id": 46,
+      "dup_by_text_exact": 0,
+      "dup_by_text_norm": 0
+    }
+  },
+  "load_stats": {
+    "README.txt": {
+      "raw_lines": 61,
+      "empty_lines": 24,
+      "bad_lines": 37,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2013dev-A.txt": {
+      "raw_lines": 1654,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2013test-A.txt": {
+      "raw_lines": 3547,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2013train-A.txt": {
+      "raw_lines": 9684,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2014sarcasm-A.txt": {
+      "raw_lines": 86,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2014test-A.txt": {
+      "raw_lines": 1853,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2015test-A.txt": {
+      "raw_lines": 2390,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2015train-A.txt": {
+      "raw_lines": 489,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2016dev-A.txt": {
+      "raw_lines": 1999,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2016devtest-A.txt": {
+      "raw_lines": 2000,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2016test-A.txt": {
+      "raw_lines": 20633,
+      "empty_lines": 0,
+      "bad_lines": 1,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "twitter-2016train-A.txt": {
+      "raw_lines": 6000,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "livejournal-2014test-A.tsv": {
+      "raw_lines": 1142,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    },
+    "sms-2013test-A.tsv": {
+      "raw_lines": 2094,
+      "empty_lines": 0,
+      "bad_lines": 0,
+      "invalid_label_lines": 0,
+      "empty_text": 0
+    }
+  }
+}

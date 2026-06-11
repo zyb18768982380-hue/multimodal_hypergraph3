@@ -1,0 +1,57 @@
+{
+  "Text-only (DeBERTa-v3-base)": {
+    "macro_f1": 0.5778,
+    "accuracy": 0.6303,
+    "std_f1": 0.0062,
+    "std_acc": 0.0034,
+    "per_class_f1": {
+      "positive": 0.71,
+      "neutral": 0.57,
+      "negative": 0.47
+    },
+    "support": {
+      "positive": 1041,
+      "neutral": 770,
+      "negative": 149
+    },
+    "weighted_f1": 0.6367551020408163
+  },
+  "Gated Fusion": {
+    "macro_f1": 0.5724,
+    "accuracy": 0.6261,
+    "std_f1": 0.0116,
+    "std_acc": 0.0118,
+    "weighted_f1": 0.6224000000000001
+  },
+  "Early Fusion": {
+    "macro_f1": 0.5707,
+    "accuracy": 0.6234,
+    "std_f1": 0.0113,
+    "std_acc": 0.0106,
+    "weighted_f1": 0.6207
+  },
+  "Cross-Attention Fusion": {
+    "macro_f1": 0.5664,
+    "accuracy": 0.6242,
+    "std_f1": 0.0136,
+    "std_acc": 0.0104,
+    "weighted_f1": 0.6164000000000001
+  },
+  "DeBERTa-v3-large (text-only)": {
+    "macro_f1": 0.5692,
+    "accuracy": 0.6285,
+    "std_f1": 0.0101,
+    "std_acc": 0.0122,
+    "weighted_f1": 0.6192000000000001
+  },
+  "Ensemble (soft voting)": {
+    "macro_f1": 0.5867,
+    "accuracy": 0.6332,
+    "weighted_f1": 0.634
+  },
+  "Ensemble (hard voting)": {
+    "macro_f1": 0.5818,
+    "accuracy": 0.6327,
+    "weighted_f1": 0.6337
+  }
+}

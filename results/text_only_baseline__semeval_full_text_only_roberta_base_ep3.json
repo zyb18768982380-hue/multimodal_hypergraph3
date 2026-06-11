@@ -1,0 +1,96 @@
+{
+  "run_name": "semeval_full_text_only_roberta_base_ep3",
+  "dataset": "semeval",
+  "manifest_paths": [
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\semeval_subtask_a\\manifest.jsonl"
+  ],
+  "splits": {
+    "train": [
+      "train"
+    ],
+    "dev": [
+      "dev",
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "roberta-base",
+  "max_length": 96,
+  "batch_size": 16,
+  "epochs": 3,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "cache_dir": "C:\\Users\\17622\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": true,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": true,
+    "replace_mention": true,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 15628,
+    "dev": 5615,
+    "test": 31493
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7099148839590127,
+      "dev": {
+        "loss": 0.7409162436030868,
+        "acc": 0.6466607301869991,
+        "macro_f1": 0.6359967495426925,
+        "weighted_f1": 0.6491545029615716
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.536916425415413,
+      "dev": {
+        "loss": 0.777484663106777,
+        "acc": 0.6507569011576135,
+        "macro_f1": 0.6457309881192885,
+        "weighted_f1": 0.6523820587743681
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.41179899221616,
+      "dev": {
+        "loss": 0.9152234312348556,
+        "acc": 0.6368655387355299,
+        "macro_f1": 0.6341048961969384,
+        "weighted_f1": 0.6405045619898603
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.6915514677897315,
+    "acc": 0.7180008255802877,
+    "macro_f1": 0.7064915600366918,
+    "weighted_f1": 0.7190539985946823,
+    "cm": [
+      [
+        7919,
+        3108,
+        386
+      ],
+      [
+        2034,
+        11109,
+        1906
+      ],
+      [
+        226,
+        1221,
+        3584
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.7780    0.6939    0.7335     11413\n           1     0.7196    0.7382    0.7288     15049\n           2     0.6099    0.7124    0.6572      5031\n\n    accuracy                         0.7180     31493\n   macro avg     0.7025    0.7148    0.7065     31493\nweighted avg     0.7232    0.7180    0.7191     31493\n"
+  }
+}

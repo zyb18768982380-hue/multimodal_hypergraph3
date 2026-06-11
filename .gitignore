@@ -1,0 +1,14 @@
+.venv/
+data/
+hf_cache/
+models/
+.idea/
+__pycache__/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.h5
+*.npy
+*.npz

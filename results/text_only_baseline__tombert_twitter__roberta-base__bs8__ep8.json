@@ -1,0 +1,139 @@
+{
+  "run_name": "tombert_twitter__roberta-base__bs8__ep8",
+  "dataset": "tombert_twitter",
+  "manifest_paths": [
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_train.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_dev.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_test.jsonl"
+  ],
+  "label_semantics": {
+    "negative": 0,
+    "neutral": 1,
+    "positive": 2
+  },
+  "text_field": "text_with_marker",
+  "append_emoji": false,
+  "append_emoticon": false,
+  "append_max_items": 0,
+  "emoji_branch": {
+    "source": "none",
+    "fusion": "concat",
+    "emb_dim": 64,
+    "max_len": 8,
+    "min_freq": 1,
+    "vocab_max_size": 0,
+    "vocab_size": 0
+  },
+  "image_branch": {
+    "enabled": true,
+    "clip_model": "openai/clip-vit-large-patch14",
+    "fusion": "cross_attn",
+    "mm_hidden": 256,
+    "mm_heads": 4,
+    "mm_dropout": 0.2,
+    "on_bad_image": "blank",
+    "freeze_image_encoder": false,
+    "freeze_text_encoder": false
+  },
+  "splits": {
+    "train": [
+      "train"
+    ],
+    "dev": [
+      "dev",
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "roberta-base",
+  "max_length": 128,
+  "batch_size": 8,
+  "epochs": 8,
+  "lr": 1e-05,
+  "weight_decay": 0.01,
+  "seed": 44,
+  "versions": {
+    "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+    "torch": "2.9.1+cpu",
+    "numpy": "2.3.5",
+    "transformers": "4.57.1"
+  },
+  "tokenizer_info": {
+    "name_or_path": "roberta-base",
+    "vocab_size": 50265,
+    "len": 50265,
+    "is_fast": true
+  },
+  "cache_dir": "C:\\Users\\17622\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": false,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": false,
+    "replace_mention": false,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 3562,
+    "dev": 1176,
+    "test": 1234
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9103224385078712,
+      "dev": {
+        "loss": 0.7925730968008236,
+        "acc": 0.6292517006802721,
+        "macro_f1": 0.6011593007870014,
+        "weighted_f1": 0.6202985506101106
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7197792608574901,
+      "dev": {
+        "loss": 0.6896253532292892,
+        "acc": 0.6998299319727891,
+        "macro_f1": 0.6825575572582387,
+        "weighted_f1": 0.6991684241484304
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5895993825165146,
+      "dev": {
+        "loss": 0.7160251929240973,
+        "acc": 0.6828231292517006,
+        "macro_f1": 0.6667754449455052,
+        "weighted_f1": 0.6733747417588021
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.6827088605973028,
+    "acc": 0.6985413290113452,
+    "macro_f1": 0.6850378587549019,
+    "weighted_f1": 0.6984010134679067,
+    "cm": [
+      [
+        114,
+        22,
+        32
+      ],
+      [
+        60,
+        370,
+        143
+      ],
+      [
+        16,
+        99,
+        378
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.6000    0.6786    0.6369       168\n           1     0.7536    0.6457    0.6955       573\n           2     0.6835    0.7667    0.7228       493\n\n    accuracy                         0.6985      1234\n   macro avg     0.6790    0.6970    0.6850      1234\nweighted avg     0.7047    0.6985    0.6984      1234\n"
+  }
+}

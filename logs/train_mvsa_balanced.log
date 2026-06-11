@@ -1,0 +1,71 @@
+2025-12-10 19:19:16 - INFO - Device: cpu
+2025-12-10 19:19:16 - INFO - 加载特征: 文本=23167, 图像=23163
+2025-12-10 19:19:16 - INFO - 共同样本: 22227 个
+2025-12-10 19:19:16 - INFO - Original Train: 15676, Val: 1960, Test: 1960
+2025-12-10 19:19:16 - INFO - Train 类别分布: Pos=7493, Neu=7036, Neg=1147
+2025-12-10 19:19:16 - INFO - 过采样策略: Negative x6, Neutral x2
+2025-12-10 19:19:16 - INFO - After oversampling: 28447 samples
+2025-12-10 19:19:16 - INFO -  Model: MVSA Balanced - Negative & Neutral Oversampling
+2025-12-10 19:19:16 - INFO - ============================================================
+2025-12-10 19:19:16 - INFO - ✓ Negative samples oversampled (6x)
+2025-12-10 19:19:16 - INFO - ✓ Neutral samples oversampled (2x)
+2025-12-10 19:19:16 - INFO - ✓ Dropout: 0.5
+2025-12-10 19:19:16 - INFO - ============================================================
+2025-12-10 19:19:17 - INFO - Focal Loss: alpha=[1.0, 1.5, 3.0], gamma=2.0
+2025-12-10 19:19:17 - INFO - Batch size: 64, Steps per epoch: 445
+2025-12-10 19:20:16 - INFO - Epoch   1 | loss 0.7732 | lr 5.00e-04 | val_acc 0.4531 | val_f1 0.3560  saved
+2025-12-10 19:20:16 - INFO -           | F1: pos=0.200, neu=0.592, neg=0.275
+2025-12-10 19:21:15 - INFO - Epoch   2 | loss 0.3188 | lr 5.00e-04 | val_acc 0.4679 | val_f1 0.3189
+2025-12-10 19:22:15 - INFO - Epoch   3 | loss 0.2313 | lr 5.00e-04 | val_acc 0.5276 | val_f1 0.4247  saved
+2025-12-10 19:22:15 - INFO -           | F1: pos=0.443, neu=0.610, neg=0.221
+2025-12-10 19:23:14 - INFO - Epoch   4 | loss 0.1849 | lr 4.99e-04 | val_acc 0.5122 | val_f1 0.4478  saved
+2025-12-10 19:23:14 - INFO -           | F1: pos=0.447, neu=0.582, neg=0.315
+2025-12-10 19:24:21 - INFO - Epoch   5 | loss 0.1468 | lr 4.98e-04 | val_acc 0.5168 | val_f1 0.4165
+2025-12-10 19:25:29 - INFO - Epoch   6 | loss 0.1138 | lr 4.97e-04 | val_acc 0.5102 | val_f1 0.4204
+2025-12-10 19:26:36 - INFO - Epoch   7 | loss 0.0939 | lr 4.96e-04 | val_acc 0.5153 | val_f1 0.4154
+2025-12-10 19:27:44 - INFO - Epoch   8 | loss 0.0795 | lr 4.94e-04 | val_acc 0.5082 | val_f1 0.4067
+2025-12-10 19:28:51 - INFO - Epoch   9 | loss 0.0686 | lr 4.92e-04 | val_acc 0.5250 | val_f1 0.4258
+2025-12-10 19:29:59 - INFO - Epoch  10 | loss 0.0647 | lr 4.90e-04 | val_acc 0.5209 | val_f1 0.4530  saved
+2025-12-10 19:29:59 - INFO -           | F1: pos=0.554, neu=0.525, neg=0.280
+2025-12-10 19:31:06 - INFO - Epoch  11 | loss 0.0631 | lr 4.88e-04 | val_acc 0.5209 | val_f1 0.4428
+2025-12-10 19:32:13 - INFO - Epoch  12 | loss 0.0574 | lr 4.85e-04 | val_acc 0.4990 | val_f1 0.4127
+2025-12-10 19:33:20 - INFO - Epoch  13 | loss 0.0570 | lr 4.83e-04 | val_acc 0.5107 | val_f1 0.4287
+2025-12-10 19:34:25 - INFO - Epoch  14 | loss 0.0513 | lr 4.80e-04 | val_acc 0.5046 | val_f1 0.4198
+2025-12-10 19:35:23 - INFO - Epoch  15 | loss 0.0488 | lr 4.76e-04 | val_acc 0.5077 | val_f1 0.4265
+2025-12-10 19:36:20 - INFO - Epoch  16 | loss 0.0493 | lr 4.73e-04 | val_acc 0.5082 | val_f1 0.4189
+2025-12-10 19:37:17 - INFO - Epoch  17 | loss 0.0473 | lr 4.69e-04 | val_acc 0.5051 | val_f1 0.4178
+2025-12-10 19:38:15 - INFO - Epoch  18 | loss 0.0429 | lr 4.66e-04 | val_acc 0.5153 | val_f1 0.4198
+2025-12-10 19:39:12 - INFO - Epoch  19 | loss 0.0464 | lr 4.61e-04 | val_acc 0.5117 | val_f1 0.4216
+2025-12-10 19:40:15 - INFO - Epoch  20 | loss 0.0420 | lr 4.57e-04 | val_acc 0.5245 | val_f1 0.4286
+2025-12-10 19:40:15 - INFO -           | F1: pos=0.585, neu=0.486, neg=0.214
+2025-12-10 19:41:22 - INFO - Epoch  21 | loss 0.0397 | lr 4.53e-04 | val_acc 0.5051 | val_f1 0.4169
+2025-12-10 19:42:30 - INFO - Epoch  22 | loss 0.0414 | lr 4.48e-04 | val_acc 0.5128 | val_f1 0.4154
+2025-12-10 19:43:37 - INFO - Epoch  23 | loss 0.0414 | lr 4.43e-04 | val_acc 0.5117 | val_f1 0.4286
+2025-12-10 19:44:45 - INFO - Epoch  24 | loss 0.0380 | lr 4.38e-04 | val_acc 0.5071 | val_f1 0.4272
+2025-12-10 19:45:53 - INFO - Epoch  25 | loss 0.0374 | lr 4.33e-04 | val_acc 0.5026 | val_f1 0.4159
+2025-12-10 19:47:01 - INFO - Epoch  26 | loss 0.0374 | lr 4.28e-04 | val_acc 0.5112 | val_f1 0.4102
+2025-12-10 19:48:07 - INFO - Epoch  27 | loss 0.0370 | lr 4.22e-04 | val_acc 0.5265 | val_f1 0.4318
+2025-12-10 19:49:15 - INFO - Epoch  28 | loss 0.0375 | lr 4.16e-04 | val_acc 0.5015 | val_f1 0.4219
+2025-12-10 19:50:22 - INFO - Epoch  29 | loss 0.0368 | lr 4.10e-04 | val_acc 0.5138 | val_f1 0.4244
+2025-12-10 19:51:30 - INFO - Epoch  30 | loss 0.0341 | lr 4.04e-04 | val_acc 0.5138 | val_f1 0.4297
+2025-12-10 19:51:30 - INFO -           | F1: pos=0.548, neu=0.516, neg=0.226
+2025-12-10 19:51:30 - INFO - Early stopping at epoch 30
+2025-12-10 19:51:30 - INFO -  Best val_f1: 0.4530
+2025-12-10 19:51:30 - INFO - === Final Test Set Evaluation ===
+2025-12-10 19:51:30 - INFO - Test Accuracy:  0.4974
+2025-12-10 19:51:30 - INFO - Test F1 (macro): 0.4236
+2025-12-10 19:51:30 - INFO - Per-class F1: pos=0.5158, neu=0.5232, neg=0.2318
+2025-12-10 19:51:30 - INFO - 
+详细分类报告:
+2025-12-10 19:51:30 - INFO - 
+              precision    recall  f1-score   support
+
+    positive       0.53      0.50      0.52       913
+     neutral       0.51      0.53      0.52       907
+    negative       0.22      0.25      0.23       140
+
+    accuracy                           0.50      1960
+   macro avg       0.42      0.43      0.42      1960
+weighted avg       0.50      0.50      0.50      1960
+
+2025-12-10 19:51:30 - INFO -  Model saved to: C:\Users\17622\multimodal_hypergraph\models/hybrid_mvsa_balanced.pth

@@ -1,0 +1,122 @@
+{
+  "run_name": "tombert_twitter_mm_crossattn_ep3",
+  "dataset": "tombert_twitter",
+  "manifest_paths": [
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_train.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_dev.jsonl",
+    "C:\\Users\\17622\\multimodal_hypergraph\\data\\processed\\tombert_absa\\twitter\\manifest_test.jsonl"
+  ],
+  "text_field": "text",
+  "append_emoji": false,
+  "append_emoticon": false,
+  "append_max_items": 0,
+  "emoji_branch": {
+    "source": "none",
+    "fusion": "concat",
+    "emb_dim": 64,
+    "max_len": 8,
+    "min_freq": 1,
+    "vocab_max_size": 0,
+    "vocab_size": 0
+  },
+  "image_branch": {
+    "enabled": true,
+    "clip_model": "openai/clip-vit-base-patch32",
+    "fusion": "cross_attn",
+    "mm_hidden": 256,
+    "mm_heads": 4,
+    "mm_dropout": 0.2,
+    "on_bad_image": "blank",
+    "freeze_image_encoder": true,
+    "freeze_text_encoder": false
+  },
+  "splits": {
+    "train": [
+      "train"
+    ],
+    "dev": [
+      "dev",
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "roberta-base",
+  "max_length": 128,
+  "batch_size": 8,
+  "epochs": 3,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "cache_dir": "C:\\Users\\17622\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": false,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": false,
+    "replace_mention": false,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 3562,
+    "dev": 1176,
+    "test": 1234
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9110357601680028,
+      "dev": {
+        "loss": 0.8249953170211948,
+        "acc": 0.5408163265306123,
+        "macro_f1": 0.40890996370448424,
+        "weighted_f1": 0.5097542705174799
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8058488467215422,
+      "dev": {
+        "loss": 0.8171266100439084,
+        "acc": 0.5552721088435374,
+        "macro_f1": 0.552975340177941,
+        "weighted_f1": 0.5503087605875595
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7327037791767462,
+      "dev": {
+        "loss": 0.8689320346936077,
+        "acc": 0.5314625850340136,
+        "macro_f1": 0.45902972275880366,
+        "weighted_f1": 0.49277800697533963
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.8495696199517097,
+    "acc": 0.5583468395461912,
+    "macro_f1": 0.47712639210718505,
+    "weighted_f1": 0.5196552481040385,
+    "cm": [
+      [
+        42,
+        116,
+        10
+      ],
+      [
+        19,
+        499,
+        55
+      ],
+      [
+        5,
+        340,
+        148
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.6364    0.2500    0.3590       168\n           1     0.5225    0.8709    0.6531       573\n           2     0.6948    0.3002    0.4193       493\n\n    accuracy                         0.5583      1234\n   macro avg     0.6179    0.4737    0.4771      1234\nweighted avg     0.6069    0.5583    0.5197      1234\n"
+  }
+}

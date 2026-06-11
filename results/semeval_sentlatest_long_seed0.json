@@ -1,0 +1,172 @@
+{
+  "run_name": "semeval_sentlatest_long_seed0",
+  "dataset": "semeval",
+  "manifest_paths": [
+    "D:\\zyb\\multimodal_hypergraph\\data\\processed\\semeval_subtask_a\\manifest.jsonl"
+  ],
+  "label_semantics": {
+    "positive": 0,
+    "neutral": 1,
+    "negative": 2
+  },
+  "text_field": "text",
+  "append_emoji": true,
+  "append_emoticon": false,
+  "append_max_items": 4,
+  "emoji_branch": {
+    "source": "emoji",
+    "fusion": "gate",
+    "emb_dim": 64,
+    "max_len": 8,
+    "min_freq": 1,
+    "vocab_max_size": 0,
+    "vocab_size": 2
+  },
+  "image_branch": {
+    "enabled": false,
+    "clip_model": "",
+    "fusion": "",
+    "mm_hidden": 0,
+    "mm_heads": 0,
+    "mm_dropout": 0.0,
+    "on_bad_image": "",
+    "freeze_image_encoder": false,
+    "freeze_text_encoder": false
+  },
+  "splits": {
+    "train": [
+      "train"
+    ],
+    "dev": [
+      "dev",
+      "devtest"
+    ],
+    "test": [
+      "test"
+    ]
+  },
+  "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+  "max_length": 128,
+  "batch_size": 32,
+  "epochs": 8,
+  "lr": 1e-05,
+  "weight_decay": 0.01,
+  "lr_head": 0.0,
+  "warmup_ratio": 0.06,
+  "lr_scheduler": "cosine",
+  "grad_clip": 1.0,
+  "label_smoothing": 0.05,
+  "seed": 0,
+  "versions": {
+    "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+    "torch": "2.6.0+cu124",
+    "numpy": "2.4.3",
+    "transformers": "5.7.0"
+  },
+  "tokenizer_info": {
+    "name_or_path": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "vocab_size": 50265,
+    "len": 50266,
+    "is_fast": true
+  },
+  "cache_dir": "D:\\zyb\\multimodal_hypergraph\\hf_cache",
+  "local_files_only": true,
+  "text_standardize": {
+    "lower": false,
+    "replace_url": false,
+    "replace_mention": false,
+    "replace_hashtag": false
+  },
+  "sizes": {
+    "train": 15628,
+    "dev": 5615,
+    "test": 31493
+  },
+  "num_labels": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7263029420058907,
+      "dev": {
+        "loss": 0.7207018824463541,
+        "acc": 0.6737310774710596,
+        "macro_f1": 0.6773625205719928,
+        "weighted_f1": 0.676431055285034
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5700930140623042,
+      "dev": {
+        "loss": 0.6983035448938608,
+        "acc": 0.6879786286731968,
+        "macro_f1": 0.6848203278230933,
+        "weighted_f1": 0.6866681699362834
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.49451175560614813,
+      "dev": {
+        "loss": 0.7529823964631016,
+        "acc": 0.6913624220837044,
+        "macro_f1": 0.6894295364060623,
+        "weighted_f1": 0.6925475902729429
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.42891692484449023,
+      "dev": {
+        "loss": 0.7899197661741213,
+        "acc": 0.6949243098842387,
+        "macro_f1": 0.6939884957413769,
+        "weighted_f1": 0.6969828432827365
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3772325672376863,
+      "dev": {
+        "loss": 0.8498720098286867,
+        "acc": 0.6926090828138913,
+        "macro_f1": 0.6908999873363039,
+        "weighted_f1": 0.6950352457134494
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.34083276932224904,
+      "dev": {
+        "loss": 0.895356866277077,
+        "acc": 0.6895814781834372,
+        "macro_f1": 0.6868518824118396,
+        "weighted_f1": 0.6896822141576627
+      }
+    }
+  ],
+  "test": {
+    "loss": 0.6256276736858533,
+    "acc": 0.7542946051503508,
+    "macro_f1": 0.748121927619958,
+    "weighted_f1": 0.7540953768168144,
+    "cm": [
+      [
+        9228,
+        2000,
+        185
+      ],
+      [
+        2709,
+        10722,
+        1618
+      ],
+      [
+        106,
+        1120,
+        3805
+      ]
+    ],
+    "report": "              precision    recall  f1-score   support\n\n           0     0.7663    0.8086    0.7868     11413\n           1     0.7746    0.7125    0.7422     15049\n           2     0.6785    0.7563    0.7153      5031\n\n    accuracy                         0.7543     31493\n   macro avg     0.7398    0.7591    0.7481     31493\nweighted avg     0.7562    0.7543    0.7541     31493\n"
+  }
+}
